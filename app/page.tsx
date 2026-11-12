@@ -260,7 +260,6 @@ const NewsCycle = () => {
         ["Semafor", "https://www.semafor.com/"],
         ["Skeptical Inquirer", "https://skepticalinquirer.org/"],
         ["Slate", "https://slate.com/"],
-        ["Smart Set", "https://www.thesmartset.com/"],
         ["Smithsonian Magazine", "https://www.smithsonianmag.com/"],
         ["Spiked-Online", "https://www.spiked-online.com/"],
         ["Technology Review", "https://www.technologyreview.com"],

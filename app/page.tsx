@@ -254,7 +254,6 @@ const NewsCycle = () => {
         ["Public Discourse", "https://www.thepublicdiscourse.com/"],
         ["Public Domain Review", "https://publicdomainreview.org/"],
         ["Reason", "https://reason.com/"],
-        ["Salon", "https://www.salon.com/"],
         ["ScienceDaily", "https://www.sciencedaily.com/"],
         ["Scientific American", "https://www.scientificamerican.com/"],
         ["Semafor", "https://www.semafor.com/"],
